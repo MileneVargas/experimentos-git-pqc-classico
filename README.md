@@ -14,7 +14,7 @@ ML-KEM-768 (pós-quântico).
 - `resultados_sessao_servidor_unico.csv`: resultados da sessão SSH
 - `preparar_ssh_kex.py` e `medir_kex_servidor_unico.sh`: medem o tempo da troca de chaves
 - `resultados_kex_servidor_unico.csv`: resultados da troca de chaves
-- `teste_mann_whitney.py`: faz a análise estatística
+- `teste_wilcoxon.py`: faz a análise estatística (teste de postos com sinais de Wilcoxon, pareado por repetição)
 
 ## Uso
 
@@ -23,4 +23,4 @@ ML-KEM-768 (pós-quântico).
     bash experimento_git.sh executar
     bash medir_sessao_servidor_unico.sh executar
     bash medir_kex_servidor_unico.sh executar
-    python3 teste_mann_whitney.py arquivo.csv
+    python3 teste_wilcoxon.py arquivo.csv
